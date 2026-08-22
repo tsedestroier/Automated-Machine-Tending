@@ -1,0 +1,17 @@
+
+Files:             final_A_to_B_0.mcap
+Bag size:          45.1 MiB
+Storage id:        mcap
+ROS Distro:        jazzy
+Duration:          80.846770521s
+Start:             Aug 16 2026 22:58:00.832656467 (1786939080.832656467)
+End:               Aug 16 2026 22:59:21.679426988 (1786939161.679426988)
+Messages:          114625
+Topic information: Topic: /joint_states | Type: sensor_msgs/msg/JointState | Count: 37815 | Serialization Format: cdr
+                   Topic: /robot_description | Type: std_msgs/msg/String | Count: 1 | Serialization Format: cdr
+                   Topic: /scaled_joint_trajectory_controller/controller_state | Type: control_msgs/msg/JointTrajectoryControllerState | Count: 37505 | Serialization Format: cdr
+                   Topic: /speed_scaling_state_broadcaster/speed_scaling | Type: std_msgs/msg/Float64 | Count: 37725 | Serialization Format: cdr
+                   Topic: /tf | Type: tf2_msgs/msg/TFMessage | Count: 1578 | Serialization Format: cdr
+                   Topic: /tf_static | Type: tf2_msgs/msg/TFMessage | Count: 1 | Serialization Format: cdr
+Service:           0
+Service information: 
