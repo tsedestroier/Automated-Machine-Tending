@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# ROS / colcon generated folders
+build/
+install/
+log/
+
+# Large recordings / binaries
+*.mcap
+*.db3
+*.bag
+
+# IDE / Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.tmp
